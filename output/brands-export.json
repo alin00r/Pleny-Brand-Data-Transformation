@@ -1,0 +1,192 @@
+[
+  {
+    "_id": "66069ff93007b006635c0245",
+    "brandName": "Ward, Hand and Ortiz",
+    "headquarters": "Jastside",
+    "numberOfLocations": 2132,
+    "createdAt": "2026-05-22T20:14:38.615Z",
+    "updatedAt": "2026-05-22T20:14:38.615Z",
+    "yearFounded": 1970
+  },
+  {
+    "_id": "66069ff93007b006635c0246",
+    "brandName": "Ergonomic Frozen Bacon",
+    "yearFounded": 1600,
+    "headquarters": "Gavinstead",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-22T20:14:38.621Z",
+    "updatedAt": "2026-05-22T20:14:38.621Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0247",
+    "brandName": "Breitenberg, Greenholt and Ledner",
+    "yearFounded": 1982,
+    "headquarters": "Fort Lenna",
+    "numberOfLocations": 1000,
+    "createdAt": "2026-05-22T20:14:38.633Z",
+    "updatedAt": "2026-05-22T20:14:38.633Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0248",
+    "brandName": "Modern Granite Fish",
+    "yearFounded": 1970,
+    "headquarters": "Kundebury",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-22T20:14:38.634Z",
+    "updatedAt": "2026-05-22T20:14:38.634Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0249",
+    "brandName": "Gorgeous Granite Pizza",
+    "headquarters": "Jonesborough",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-22T20:14:38.635Z",
+    "updatedAt": "2026-05-22T20:14:38.635Z",
+    "yearFounded": 1980
+  },
+  {
+    "_id": "66069ff93007b006635c024a",
+    "brandName": "Oriental Plastic Pants",
+    "yearFounded": 1970,
+    "headquarters": "Wardfort",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-22T20:14:38.637Z",
+    "updatedAt": "2026-05-22T20:14:38.637Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024b",
+    "brandName": "Refined Granite Towels",
+    "yearFounded": 1600,
+    "headquarters": "Lemkeland",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-22T20:14:38.638Z",
+    "updatedAt": "2026-05-22T20:14:38.638Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024c",
+    "brandName": "Corkery Inc",
+    "yearFounded": 1935,
+    "numberOfLocations": 9200,
+    "createdAt": "2026-05-22T20:14:38.643Z",
+    "headquarters": "DuBuqueburgh",
+    "updatedAt": "2026-05-22T20:14:38.643Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024d",
+    "yearFounded": 1600,
+    "headquarters": "West Mylesboro",
+    "numberOfLocations": 1,
+    "brandName": "Licensed Concrete Tuna",
+    "createdAt": "2026-05-22T20:14:38.645Z",
+    "updatedAt": "2026-05-22T20:14:38.645Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024e",
+    "brandName": "Generic Cotton Pizza",
+    "yearFounded": 1600,
+    "headquarters": "North Ralphport",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-22T20:14:38.646Z",
+    "updatedAt": "2026-05-22T20:14:38.646Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd360",
+    "brandName": "Schiller - Harber Startup",
+    "yearFounded": 2026,
+    "headquarters": "Schuppeburgh",
+    "numberOfLocations": 1,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.667Z",
+    "updatedAt": "2026-05-22T20:14:38.667Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd361",
+    "brandName": "Welch LLC Heritage",
+    "yearFounded": 1600,
+    "headquarters": "Nicolehaven",
+    "numberOfLocations": 2,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd362",
+    "brandName": "Rohan LLC Retail",
+    "yearFounded": 1958,
+    "headquarters": "South Darrel",
+    "numberOfLocations": 187,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd363",
+    "brandName": "Marks LLC Luxury",
+    "yearFounded": 1956,
+    "headquarters": "Lake Evelinefort",
+    "numberOfLocations": 4,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd364",
+    "brandName": "Von - Hermiston Tech",
+    "yearFounded": 2002,
+    "headquarters": "Ashleefort",
+    "numberOfLocations": 1102,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd365",
+    "brandName": "Ledner - Koelpin Family",
+    "yearFounded": 1754,
+    "headquarters": "North Destiny",
+    "numberOfLocations": 2,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd366",
+    "brandName": "Leffler Group Enterprise",
+    "yearFounded": 1886,
+    "headquarters": "Lake Maxime",
+    "numberOfLocations": 10000,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd367",
+    "brandName": "Klein, Mills and Padberg Lifestyle",
+    "yearFounded": 1991,
+    "headquarters": "Lake Hope",
+    "numberOfLocations": 28,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd368",
+    "brandName": "Zemlak and Sons Artisan",
+    "yearFounded": 1871,
+    "headquarters": "South Theresiaton",
+    "numberOfLocations": 1,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  },
+  {
+    "_id": "6a10b92e51fc37aa552cd369",
+    "brandName": "Veum - Ratke Green",
+    "yearFounded": 2018,
+    "headquarters": "North Alan",
+    "numberOfLocations": 467,
+    "__v": 0,
+    "createdAt": "2026-05-22T20:14:38.669Z",
+    "updatedAt": "2026-05-22T20:14:38.669Z"
+  }
+]
